@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>SPA Julyo Ganiko | Massagens e Day Spa em Guarulhos</title>
+<meta name="description" content="Spa urbano em Guarulhos: massagens, terapias orientais e Day Spa. Reserve pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SPA Julyo Ganiko">
+<meta property="og:description" content="Massagens, terapias orientais e Day Spa em Guarulhos.">
+<meta property="og:url" content="https://graficoscripto-cmyk.github.io/spa-julyo-ganiko/">
+<meta property="og:image" content="https://graficoscripto-cmyk.github.io/spa-julyo-ganiko/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3a180e">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" as="image" href="img/sala-individual.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--noite:#3a180e;--vinho:#7d2318;--terra:#a9401f;--ouro:#cbb77f;--areia:#f1e3c8;--creme:#faf0de;--cacau:#4a1d04}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font:400 17px/1.6 Figtree,system-ui,sans-serif;background:var(--noite);color:var(--creme);overflow-x:hidden}
+h1,h2,h3{font-family:'Shippori Mincho',serif;line-height:1.18;font-weight:700}
+h2{font-size:clamp(28px,7.6vw,46px);margin-bottom:14px}
+img{max-width:100%;display:block}
+a{color:inherit}
+section{padding:72px 24px;scroll-margin-top:60px}
+.wrap{max-width:1100px;margin:auto}
+.tag{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ouro);margin-bottom:10px}
+header{position:fixed;inset:10px 10px auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px 6px 14px;background:rgba(250,240,222,.95);color:var(--cacau);border-radius:60px;transition:transform .35s;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+header.off{transform:translateY(-150%)}
+.brand{display:flex;align-items:center;min-height:44px}.brand img{height:40px;width:auto}
+nav{display:none;gap:8px}nav a{text-decoration:none;font-weight:500;padding:10px 14px;min-height:44px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:50px;background:var(--ouro);color:var(--cacau);font:700 16px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer}
+header .btn{background:var(--vinho);color:var(--creme);min-height:44px;padding:0 20px}
+.hero{display:flex;flex-direction:column;min-height:100svh;background:linear-gradient(160deg,var(--noite),#5c1f12)}
+.hero .foto{position:relative;height:56svh;min-height:340px;overflow:hidden}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:in 1.2s ease both}
+.hero .foto:after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,#3f190e)}
+@keyframes in{from{opacity:.3;transform:scale(1.07)}to{opacity:1;transform:none}}
+.hero .txt{padding:14px 24px 96px}
+.selo{display:inline-block;font-size:14px;font-weight:700;border:1px solid var(--ouro);padding:6px 12px;margin-bottom:16px;color:var(--areia)}
+.hero h1{font-size:clamp(34px,9.4vw,62px);margin-bottom:10px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.hero p{margin-bottom:22px;color:var(--areia)}
+.ritual{background:var(--areia);color:var(--cacau)}.ritual .tag,.voz .tag{color:var(--terra)}
+.trilha{position:relative;margin-top:34px;display:grid;gap:34px;max-width:560px}
+.trilha svg{position:absolute;left:0;top:0;width:64px;height:100%}
+.fio{stroke:var(--terra);stroke-width:2.5;fill:none;stroke-dasharray:1;stroke-dashoffset:1}
+.passo{position:relative;display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center}
+.gota{position:relative;width:64px;height:64px;border-radius:50%;background:var(--creme);border:2px solid var(--ouro);display:grid;place-items:center;z-index:1}
+.gota svg{position:static;width:34px;height:34px;fill:none;stroke:var(--vinho);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gota:after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--terra);opacity:0}
+.passo.on .gota:after{animation:onda 2.6s ease-out infinite}
+@keyframes onda{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.55)}}
+.passo div:last-child{opacity:.35;transform:translateX(14px);transition:.6s}.passo.on div:last-child{opacity:1;transform:none}
+.passo h3{font-size:21px}
+.day{background:linear-gradient(180deg,var(--vinho),#561509)}
+.cards{display:grid;gap:16px;margin-top:28px}
+.card{border:1px solid rgba(203,183,127,.5);border-radius:22px;padding:22px;background:rgba(58,24,14,.35);display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:23px;color:var(--areia)}.card small{font-weight:700;color:var(--ouro)}
+.card .btn{margin-top:auto}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{border:1px solid rgba(203,183,127,.55);padding:9px 15px;border-radius:40px;font-size:15px}
+.espaco{background:var(--noite)}
+.fotos{display:grid;gap:16px;margin-top:28px}
+figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.4}
+figure img{width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;inset:auto 0 0;padding:44px 20px 16px;background:linear-gradient(transparent,rgba(30,10,5,.9));font-weight:700;text-shadow:0 2px 10px #000}
+.voz{background:var(--creme);color:var(--cacau)}
+blockquote{background:#fff7e9;border-left:4px solid var(--ouro);border-radius:0 18px 18px 0;padding:20px;box-shadow:0 10px 28px rgba(74,29,4,.1)}
+blockquote cite{display:block;font-style:normal;font-weight:700;font-size:14px;color:var(--terra);margin-top:10px}
+.mais{display:inline-flex;min-height:44px;align-items:center;margin-top:20px;font-weight:700}
+.monte{background:linear-gradient(165deg,#a9401f,#6d1d10)}
+form{margin-top:26px;background:var(--creme);color:var(--cacau);border-radius:26px;padding:22px;display:grid;gap:20px;max-width:720px}
+fieldset{border:0;min-width:0}legend{font-weight:700;margin-bottom:10px}
+.op{display:flex;flex-wrap:wrap;gap:8px}
+.op input{position:absolute;opacity:0;pointer-events:none}
+.op span{display:inline-flex;align-items:center;min-height:46px;padding:0 15px;border:1.5px solid #c9ac75;border-radius:40px;cursor:pointer;font-size:15px}
+.op input:checked+span{background:var(--vinho);color:var(--creme);border-color:var(--vinho)}
+.op input:focus-visible+span{outline:3px solid var(--terra);outline-offset:2px}
+input[type=date],select{width:100%;min-height:48px;border:1.5px solid #c9ac75;border-radius:14px;padding:0 12px;font:inherit;background:#fff;color:var(--cacau);min-width:0}
+form .btn{background:var(--vinho);color:var(--creme);width:100%}
+.onde{background:var(--areia);color:var(--cacau)}.onde .tag{color:var(--terra)}.onde .btn{margin:22px 10px 0 0}
+footer{padding:44px 24px 100px;text-align:center}
+footer img{height:110px;margin:0 auto 16px}
+footer a{display:inline-flex;min-height:44px;align-items:center;margin:0 10px}
+.wa{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.wa svg{width:30px;height:30px;fill:#fff}
+@media(min-width:860px){
+nav{display:flex}
+section{padding:104px 40px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:max(620px,100svh)}
+.hero .foto{order:2;height:100%}.hero .foto:after{display:none}
+.hero .txt{align-self:center;padding:110px 5vw 60px}
+.cards{grid-template-columns:repeat(3,1fr)}
+.fotos{grid-template-columns:repeat(3,1fr)}
+.vozes{grid-template-columns:1fr 1fr!important}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#topo" aria-label="SPA Julyo Ganiko, início"><img src="img/logo.png" alt="Julyo Ganiko"></a>
+<nav><a href="#dayspa">Day Spa</a><a href="#espaco">O espaço</a><a href="#onde">Onde fica</a></nav>
+<a class="btn" href="#monte">Reservar</a>
+</header>
+
+<main id="topo">
+<div class="hero">
+<div class="foto"><img src="img/sala-individual.webp" alt="Sala de massagem de paredes avermelhadas do SPA Julyo Ganiko, com maca preparada" width="1200" height="1200" fetchpriority="high"></div>
+<div class="txt">
+<div class="selo">★ 5,0 no Google · 320 Avaliações Reais</div>
+<h1>Seu tempo de pausa em Guarulhos</h1>
+<p>Massagens, terapias orientais e Day Spa.</p>
+<a class="btn" href="#monte">Monte seu momento</a>
+</div>
+</div>
+
+<section class="ritual">
+<div class="wrap">
+<p class="tag">心魂 · Day Spa Relaxante</p>
+<h2>Um ritual, quatro pausas</h2>
+<p>Duas horas para desacelerar.</p>
+<div class="trilha" id="trilha">
+<svg viewBox="0 0 64 100" preserveAspectRatio="none" aria-hidden="true"><path class="fio" id="fio" pathLength="1" vector-effect="non-scaling-stroke" d="M32 4 C52 20 12 34 32 50 S52 80 32 96"/></svg>
+<div class="passo"><div class="gota"><svg viewBox="0 0 32 32"><path d="M5 15h22l-3 12H8zM11 10c-3-3 3-4 0-7M18 10c-3-3 3-4 0-7"/></svg></div><div><h3>Escalda-pés</h3><p>Mini ofurô de madeira.</p></div></div>
+<div class="passo"><div class="gota"><svg viewBox="0 0 32 32"><path d="M13 29c-5-1-3-8-3-13 0-4 2-7 6-7s7 3 6 8-3 4-3 8-2 5-6 4z"/><path d="M11 5h.1M16 3h.1M21 4h.1M25 7h.1"/></svg></div><div><h3>Reflexologia podal</h3><p>Leveza que começa pelos pés.</p></div></div>
+<div class="passo"><div class="gota"><svg viewBox="0 0 32 32"><path d="M16 26C7 22 6 14 7 9c5 1 9 5 9 17zm0 0c9-4 10-12 9-17-5 1-9 5-9 17zm0 0c-5-6-5-14 0-21 5 7 5 15 0 21z"/></svg></div><div><h3>Massagem terapêutica</h3><p>Um momento para soltar o corpo.</p></div></div>
+<div class="passo"><div class="gota"><svg viewBox="0 0 32 32"><path d="M6 14h17v6a8 8 0 0 1-8 8h-1a8 8 0 0 1-8-8zM23 15h2a4 4 0 0 1 0 8h-3M12 10c-3-3 3-4 0-7M18 10c-3-3 3-4 0-7"/></svg></div><div><h3>Blend de chás</h3><p>Sabores que acompanham a pausa.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="day" id="dayspa">
+<div class="wrap">
+<p class="tag">Day Spa</p>
+<h2>Escolha sua experiência</h2>
+<div class="cards">
+<article class="card"><h3>Equilíbrio</h3><small>3 horas</small><p>Escalda-pés, reflexologia, craniana e facial, pedras quentes e auriculoterapia.</p><a class="btn" href="#monte" data-exp="Day Spa Equilíbrio">Quero este</a></article>
+<article class="card"><h3>Relaxante</h3><small>2 horas</small><p>Escalda-pés, reflexologia, massagem terapêutica e blend de chás.</p><a class="btn" href="#monte" data-exp="Day Spa Relaxante">Quero este</a></article>
+<article class="card"><h3>Revigorante</h3><small>Para recarregar</small><p>Escalda-pés, reflexologia, massagem oriental, shiatsu facial e chás.</p><a class="btn" href="#monte" data-exp="Day Spa Revigorante">Quero este</a></article>
+</div>
+<div class="chips"><span>Pedras quentes</span><span>Reflexologia podal</span><span>Drenagem linfática</span><span>Quiropraxia</span><span>Reiki</span><span>Quick massage</span><span>Óleo massagem oriental</span><span>Acupuntura</span><span>Cone chinês</span><span>Auriculoterapia</span><span>Massagem oriental</span></div>
+</div>
+</section>
+
+<section class="espaco" id="espaco">
+<div class="wrap">
+<p class="tag">O espaço</p>
+<h2>Salas preparadas para você</h2>
+<div class="fotos">
+<figure><img src="img/recepcao.webp" alt="Recepção do spa com painel de madeira, logo Julyo Ganiko e poltronas" loading="lazy" width="1296" height="864"><figcaption>Recepção</figcaption></figure>
+<figure><img src="img/sala-casal.webp" alt="Sala com duas macas e luz azul para experiência a dois" loading="lazy" width="978" height="1280"><figcaption>Momento a dois</figcaption></figure>
+<figure><img src="img/sala-individual.webp" alt="Sala individual com maca e mini ofurô" loading="lazy" width="1200" height="1200"><figcaption>Sala individual</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="voz">
+<div class="wrap">
+<p class="tag">Avaliações no Google</p>
+<h2>Quem viveu, conta</h2>
+<div class="cards vozes">
+<blockquote>“O ambiente estava quentinho, decorado, lindo..tudo perfeito.”<cite>Angelina Sterzek Ferreira ★★★★★</cite></blockquote>
+<blockquote>“O espaço em si também é muito bonito e acolhedor.”<cite>Denise Bertin ★★★★★</cite></blockquote>
+<blockquote>“SPA Julyo Ganiko é um espaço que transmite muita tranquilidade.”<cite>Celia Fuckushima ★★★★★</cite></blockquote>
+<blockquote>“Ambiente limpo, organizado e acolhedor.”<cite>thais santos ★★★★★</cite></blockquote>
+</div>
+<a class="mais" href="https://www.google.com/maps/search/?api=1&query=SPA+Julyo+Ganiko+Guarulhos" target="_blank" rel="noopener">Ver no Google Maps →</a>
+</div>
+</section>
+
+<section class="monte" id="monte">
+<div class="wrap">
+<h2>Monte seu momento</h2>
+<p>Escolha e envie pelo WhatsApp.</p>
+<form id="form">
+<label><legend>Experiência</legend>
+<select name="exp" id="exp"><option>Day Spa Relaxante</option><option>Day Spa Equilíbrio</option><option>Day Spa Revigorante</option><option>Day Spa Casal</option><option>Massagem oriental</option><option>Pedras quentes</option><option>Reflexologia podal</option><option>Drenagem linfática</option><option>Quiropraxia</option><option>Acupuntura</option><option>Quero uma indicação</option></select></label>
+<fieldset><legend>Para quem?</legend><div class="op"><label><input type="radio" name="quem" value="Para mim" checked><span>Para mim</span></label><label><input type="radio" name="quem" value="Casal"><span>Casal</span></label><label><input type="radio" name="quem" value="Grupo"><span>Grupo</span></label><label><input type="radio" name="quem" value="É um presente"><span>Presente</span></label></div></fieldset>
+<fieldset><legend>Período</legend><div class="op"><label><input type="radio" name="per" value="Manhã"><span>Manhã</span></label><label><input type="radio" name="per" value="Tarde" checked><span>Tarde</span></label><label><input type="radio" name="per" value="Noite"><span>Fim do dia</span></label></div></fieldset>
+<label><legend>Data desejada (opcional)</legend><input type="date" name="data" id="data"></label>
+<button class="btn" type="submit">Enviar no WhatsApp</button>
+</form>
+</div>
+</section>
+
+<section class="onde" id="onde">
+<div class="wrap">
+<p class="tag">Onde fica</p>
+<h2>Dentro do clube de tênis Tie Break</h2>
+<p>Av. Pref. Antônio da Costa Santos, 177 · Guarulhos, SP</p>
+<p>Consulte horários pelo WhatsApp.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=SPA+Julyo+Ganiko+Guarulhos" target="_blank" rel="noopener">Como chegar</a>
+<a class="btn" href="https://www.instagram.com/spajulyoganiko/" target="_blank" rel="noopener">Instagram</a>
+</div>
+</section>
+</main>
+
+<footer><img src="img/logo-clara.png" alt="Julyo Ganiko" loading="lazy"><p>(11) 95258-0001</p></footer>
+
+<a class="wa" href="https://wa.me/5511952580001?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20reservar." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.200 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 2.900 2.900 0 0 0-.9 2.200 5.100 5.100 0 0 0 1.100 2.700 11.600 11.600 0 0 0 4.500 4c1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.2s.2-1.100.2-1.2z"/></svg></a>
+
+<script>
+const h=document.querySelector('header');let y=0;
+addEventListener('scroll',()=>{const n=scrollY;if(Math.abs(n-y)>6){h.classList.toggle('off',n>y&&n>90);y=n}},{passive:true});
+const t=document.getElementById('trilha'),fio=document.getElementById('fio'),ps=[...t.querySelectorAll('.passo')];
+function ritual(){const lim=innerHeight*.78,r=t.getBoundingClientRect();fio.style.strokeDashoffset=1-Math.max(0,Math.min(1,(lim-r.top)/r.height));ps.forEach(p=>{if(p.getBoundingClientRect().top<lim)p.classList.add('on')})}
+addEventListener('scroll',ritual,{passive:true});ritual();
+document.querySelectorAll('[data-exp]').forEach(a=>a.onclick=()=>document.getElementById('exp').value=a.dataset.exp);
+const d=new Date();document.getElementById('data').min=new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);const dt=f.get('data');
+const m=`Olá! Montei meu momento pelo site:\n• Experiência: ${f.get('exp')}\n• Para quem: ${f.get('quem')}\n• Período: ${f.get('per')}${dt?`\n• Data: ${dt.split('-').reverse().join('/')}`:''}\nPode me ajudar a reservar?`;
+location.href='https://wa.me/5511952580001?text='+encodeURIComponent(m)};
+</script>
+</body>
+</html>
